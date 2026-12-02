@@ -9,7 +9,7 @@ export interface Reason {
 }
 
 export const PROFILE = {
-  name: 'Ayman Abusura',
+  name: 'Айман Абусура',
   role: 'Fullstack-разработчик · ИИ-разработка и автоматизация',
   github: 'https://github.com/AymanAbusura',
   portfolio: 'https://aymanabusura.vercel.app/',
